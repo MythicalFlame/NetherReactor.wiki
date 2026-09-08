@@ -8,7 +8,7 @@
 
 #### Gradle
 
-First, add [JitPack](https://jitpack.io/) to your `pom.xml`:
+First, add [JitPack](https://jitpack.io/) to your `build.gradle`:
 ```gradle
 repositories {
     mavenCentral()
