@@ -22,6 +22,6 @@ Patch patch = new MethodOverwritePatch(
 
 To register a patch, simply call
 ```java
-NetherReactorBootstrapper.patch(patch);
+NetherReactorBootstrapper.registerPatch(patch);
 ```
 Note that if your patch is registered after a class is loaded, NetherReactor will try to redefine the class, which restricts some behaviour. Redefined classes may not add new fields, methods, or implement new interfaces, however, you can still modify existing methods. Therefore, you should ideally register patches during the bootstrapper phase if possible.
